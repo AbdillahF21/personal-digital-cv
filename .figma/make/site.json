@@ -1,0 +1,10 @@
+{
+  "description": "Explore Abdillah Fattah’s interactive digital CV, showcasing telecom and network experience, projects, skills, certifications, and contact details for recruiters and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
